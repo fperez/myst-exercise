@@ -17,6 +17,8 @@ export:
 
 Hello, AGU 25 world!  We **almost** finished module 5!!
 
+how cool Kirstie!!!
+
 $$
 1 + 1 = 2
 $$
